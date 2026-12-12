@@ -1,5 +1,15 @@
 # Aarav & Meera · Wedding Invitation
 
+## Sharing a link
+
+Use `/index.html` on the deployed site for the emerald invitation. The original invitation is available at `/`, `/invite`, and `/invitation.html`. Both designs include their own photos for offline viewing.
+
+Messaging apps need a public HTTPS address to fetch the preview. Next.js serves the title and an absolute link to the matching preview in the initial HTML. The emerald and classic images are `public/images/aarav-meera.jpg` and `public/images/aarav-meera-classic.jpg`. If a reverse proxy hides the public hostname, set `INVITATION_ORIGIN` to the public origin, including `https://`. For hosting without Next.js, use absolute HTTPS URLs for `og:image` and `twitter:image` and publish the JPEG with the HTML.
+
+Edit `WEDDING` in `public/index.html` to customize the emerald invitation. The root `index.html` is a separate standalone copy. When changing the names, date, or photos, also update the preview JPEG and the title and description tags in the HTML files. Link previews are read before JavaScript runs.
+
+## Original invitation
+
 Open `public/invitation.html` directly in a browser. The invitation packages its styles, interactions, photographs, artwork, fonts, and sample instrumental track in this file. Only the Google Maps links need a connection.
 
 To preview through Next.js, run `npm run dev` and open `http://localhost:3000`. The `/invite` address serves the same HTML file. Use `npm run build` and `npm start` for a production preview.

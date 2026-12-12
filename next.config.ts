@@ -5,8 +5,10 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
-        { source: "/", destination: "/invitation.html" },
-        { source: "/invite", destination: "/invitation.html" },
+        { source: "/", destination: "/wedding/classic" },
+        { source: "/invite", destination: "/wedding/classic" },
+        { source: "/invitation.html", destination: "/wedding/classic" },
+        { source: "/index.html", destination: "/wedding/emerald" },
       ],
     };
   },
