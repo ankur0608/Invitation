@@ -4,7 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Aarav &amp; Meera | A wedding storybook</title>
-<meta name="description" content="14 February 2027 · Rambagh Palace, Jaipur">
+<meta name="description" content="Join us on 14 February 2027 at Rambagh Palace, Jaipur. With love, the Shah and Mehta families.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://invitation-orcin-two.vercel.app/">
+<meta property="og:title" content="Aarav &amp; Meera’s Wedding Invitation">
+<meta property="og:description" content="Join us on 14 February 2027 at Rambagh Palace, Jaipur. With love, the Shah and Mehta families.">
+<meta property="og:image" content="https://invitation-orcin-two.vercel.app/images/aarav-meera-classic.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarav and Meera beneath a palace arch · 14 February 2027, Jaipur">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aarav &amp; Meera’s Wedding Invitation">
+<meta name="twitter:description" content="Join us on 14 February 2027 at Rambagh Palace, Jaipur. With love, the Shah and Mehta families.">
+<meta name="twitter:image" content="https://invitation-orcin-two.vercel.app/images/aarav-meera-classic.jpg">
+<meta name="twitter:image:alt" content="Aarav and Meera beneath a palace arch · 14 February 2027, Jaipur">
 <style>
 *{box-sizing:border-box}
 :root{--wine:#761a2b;--gold:#eac480;--paper:#fff6e5;--script:"Great Vibes",cursive;--sans:"Manrope Variable",sans-serif;scroll-behavior:smooth}
@@ -22,7 +36,7 @@ footer{position:relative;background:#33050b var(--palace) center/cover;color:#ff
 .book,.front{background:linear-gradient(90deg,#390313,#b45342 1%,#691120 4%,#400512 5%,transparent 8%),radial-gradient(ellipse at 45% 40%,#a22c39,#681024 75%);color:var(--gold);box-shadow:inset 0 0 0 2px #bb7150,inset 0 0 22px #370208,2px 3px #ebc18a,4px 5px #985a38,6px 7px #f3d190,8px 10px #670f18,10px 20px 32px #130000b8}
 .goldwork{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 1px 1px #460311)}
 .arch em{display:block;font:400 34px/1 var(--script)}
-.music,dialog button{width:46px;height:46px;border-radius:50%;background:var(--wine);color:var(--paper);border:1px solid var(--gold);display:grid;place-items:center;z-index:3}
+.music,.album button{width:46px;height:46px;border-radius:50%;background:var(--wine);color:var(--paper);border:1px solid var(--gold);display:grid;place-items:center;z-index:3}
 .music{position:fixed;bottom:20px;right:18px}
 section,footer{padding:90px 5%;overflow:hidden}
 #invitation{position:relative;background:linear-gradient(#4b0818c9,#500a18e6),var(--mandap) center/cover;padding-top:140px}
@@ -57,13 +71,13 @@ h3{font-size:9cqw;margin:6% auto}
 .gallery>div button:nth-child(even){transform:rotate(3deg)}
 .gallery>div button:hover{transform:scale(1.05)}
 .gallery button img{object-fit:cover}
-dialog{background:transparent;color:white;border:0;width:96vw;height:94dvh}
-dialog::backdrop{background:#190209f5}
-dialog img{object-fit:contain;padding:60px 0}
-dialog button{position:absolute;right:0;top:0}
-dialog button:nth-of-type(2){left:0;top:45%}
-dialog button:last-of-type{top:45%}
-dialog p{position:absolute;bottom:0;left:0;right:0}
+.album{background:transparent;color:white;border:0;width:96vw;height:94dvh}
+.album::backdrop{background:#190209f5}
+.album img{object-fit:contain;padding:60px 0}
+.album button{position:absolute;right:0;top:0}
+.album button:nth-of-type(2){left:0;top:45%}
+.album button:last-of-type{top:45%}
+.album p{position:absolute;bottom:0;left:0;right:0}
 footer{padding:170px 5% 120px;background-image:linear-gradient(#30010c66,#30010ca8),var(--palace)}
 .clock{display:flex;justify-content:center;gap:5vw;font-size:clamp(36px,7vw,80px);margin:30px auto 55px}
 .clock small{font-size:10px;letter-spacing:.1em}
@@ -153,7 +167,7 @@ header:before{content:"";position:absolute;inset:-15%;background:var(--wedding-s
 header{background:radial-gradient(ellipse at 100% 100%,#edc17c,transparent 47%),linear-gradient(114deg,#a45637,#cb8971 29%,#c28c66 62%,#e9bd93)}
 header:before{background:var(--cover) 50% 53%/cover;filter:blur(78px) saturate(.8);opacity:.26}
 header:after{content:"";position:absolute;inset:auto 0 0;height:7%;background:linear-gradient(0deg,#ffe1bb66,transparent);pointer-events:none;z-index:-1}
-.film{background:var(--cover) center/100% 100%}
+.film{background:var(--cover) center/100% 100%;isolation:isolate}
 @media(max-aspect-ratio:9/16){header:before{display:none}}
 .binding{position:absolute;inset:0;pointer-events:none;background:var(--cover) center/100% 100%;perspective:210cqw;perspective-origin:50% 46%}
 .binding:before,.cover,.cover:before,.cover:after{content:"";position:absolute;inset:0;background:var(--cover) center/100% 100%}
@@ -168,7 +182,7 @@ header:after{content:"";position:absolute;inset:auto 0 0;height:7%;background:li
 .tap span:before,.tap span:after{content:"◆";font-size:2.5cqw;color:#ffdf91;letter-spacing:0}
 .tap:hover span,.tap:focus-visible span{scale:1.04}
 .reset .camera,.reset .carrier,.open .binding,.opening .tap,.open .tap{visibility:hidden}
-.skip{right:20px;padding:9px 17px;background:#ffe5c28c;font-size:9px}
+.skip{right:20px;padding:9px 17px;min-height:44px;background:#ffe9ccd9;font-size:10px}
 .skip:focus:not(:focus-visible){outline:none}
 .opening .binding{animation:fadeBinding .32s 1.83s both}
 .opening .binding:before{animation:appear .58s .19s both}
@@ -395,6 +409,20 @@ footer>.clock{mix-blend-mode:multiply}
 @keyframes beckon{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
 .replay{left:27px;width:46px}
 .scroll:hover,.replay:hover{background:#fff9ed}
+.share-trigger{display:flex;align-items:center;justify-content:center;gap:8px;margin:20px auto 0;padding:12px 20px;min-height:44px;border-radius:32px;font:600 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--wine);border:1px solid #c28b4c;background:#fff3dfeb;box-shadow:0 4px 14px #59241126}
+header .share-trigger{display:none;position:absolute;z-index:1;left:20px;bottom:max(24px,env(safe-area-inset-bottom));margin:0;padding:8px 15px;font:600 10px Georgia;letter-spacing:.2em;background:#ffe9ccd9;backdrop-filter:blur(10px)}
+.reset .share-trigger{display:flex}
+.share-trigger:hover,#share .pill:hover{background:#fffbf2;color:var(--wine)}
+#share{width:min(90vw,380px);max-height:90dvh;padding:32px clamp(18px,6vw,36px) 18px;border:5px double #c38c4a;border-radius:22px;background:var(--paper) var(--parchment) center/cover;color:#643225;box-shadow:0 18px 65px #3d0d1473}
+#share::backdrop{background:#39172799;backdrop-filter:blur(5px)}
+#share .dismiss{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center}
+#share h2{font-size:clamp(34px,9vw,44px);margin:10px auto 0}
+#share p{margin:2px auto 22px;font-size:19px}
+#share .pill{min-height:46px;width:100%;border:1px solid #b47c3e;margin-top:10px;padding:11px 8px}
+#share button.pill{background:#fff7e7;color:var(--wine)}
+#share button.pill:hover{background:#ffe7c5}
+#share input{width:100%;font:16px var(--sans);padding:9px;color:var(--wine);border:1px solid #c38c4a;border-radius:8px;margin-top:12px}
+#share-status{display:block;min-height:24px;margin-top:10px;font-size:17px}
 .bless .dove{position:relative;width:41px;top:4px;--beat:1.35s}
 .bless:not(:hover) .dove i{animation:none}
 .courier{position:absolute;width:clamp(82px,21vw,108px);aspect-ratio:1254/534;top:0;left:0;z-index:3;pointer-events:none;--beat:.56s}
@@ -409,6 +437,10 @@ footer>.clock{mix-blend-mode:multiply}
 
 <svg width="0" height="0" style="position:absolute">
 <defs>
+ <g id="share-icon" fill="none" stroke="currentColor" stroke-width="1.8">
+   <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+   <path d="M8.6 10.5 15.4 6.5M8.6 13.5 15.4 17.5"/>
+ </g>
  <g id="binding"><defs><g id="rosette"><path transform="rotate(0)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(22.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(45)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(67.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(90)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(112.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(135)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(157.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(180)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(202.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(225)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(247.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(270)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(292.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(315)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><path transform="rotate(337.5)" d="M0 0Q-9-14 0-24Q9-14 0 0M0-24V-29"></path><circle r="11" fill="#842433"></circle><circle r="7"></circle><circle r="3" fill="currentColor"></circle></g><g id="corner"><path d="M26 135Q26 81 62 81Q91 81 91 54Q91 26 144 26M31 108Q51 99 51 73Q51 38 92 38Q112 38 117 26M32 32Q76 31 76 60Q76 79 60 73Q52 68 61 60"></path><use href="#rosette" transform="translate(44 44) scale(.65)"></use><use href="#rosette" transform="translate(87 80) scale(.45)"></use><path fill="currentColor" transform="translate(32 99) rotate(35)" d="M0 0Q-9-6 -2-14Q5-6 0 0"></path><path fill="currentColor" transform="translate(42 88) rotate(35)" d="M0 0Q-9-6 -2-14Q5-6 0 0"></path><path fill="currentColor" transform="translate(52 77) rotate(35)" d="M0 0Q-9-6 -2-14Q5-6 0 0"></path><path fill="currentColor" transform="translate(62 66) rotate(35)" d="M0 0Q-9-6 -2-14Q5-6 0 0"></path><path fill="currentColor" transform="translate(72 55) rotate(35)" d="M0 0Q-9-6 -2-14Q5-6 0 0"></path><path fill="currentColor" transform="translate(82 44) rotate(35)" d="M0 0Q-9-6 -2-14Q5-6 0 0"></path></g></defs><rect x="14" y="14" width="332" height="452" stroke-width="2"></rect><rect x="19" y="19" width="322" height="442" stroke-dasharray="1 4" stroke-width="2"></rect><rect x="24" y="24" width="312" height="432"></rect><use href="#corner"></use><use href="#corner" transform="translate(360) scale(-1 1)"></use><use href="#corner" transform="translate(0 480) scale(1 -1)"></use><use href="#corner" transform="translate(360 480) scale(-1)"></use><g transform="translate(180 240) scale(1 1)"><path stroke-width="2" d="M0-192 Q-14-170-48-164 Q-76-158-75-133 Q-105-134-104-106 Q-133-104-127-73 V120 Q-127 136-110 136 H0"></path><path d="M0-181 Q-12-164-45-158 Q-71-152-69-127 Q-99-128-98-100 Q-125-99-121-73 V120 Q-121 130-110 130 H0"></path><use href="#rosette" transform="translate(-142 -83) scale(.26)"></use><use href="#rosette" transform="translate(-142 -64) scale(.26)"></use><use href="#rosette" transform="translate(-142 -45) scale(.26)"></use><use href="#rosette" transform="translate(-142 -26) scale(.26)"></use><use href="#rosette" transform="translate(-142 -7) scale(.26)"></use><use href="#rosette" transform="translate(-142 12) scale(.26)"></use><use href="#rosette" transform="translate(-142 31) scale(.26)"></use><use href="#rosette" transform="translate(-142 50) scale(.26)"></use><use href="#rosette" transform="translate(-142 69) scale(.26)"></use><use href="#rosette" transform="translate(-142 88) scale(.26)"></use><path d="M0 178Q-34 146-65 166T-122 158Q-97 198-61 179T0 178M-64 167Q-91 130-112 152Q-96 149-91 160"></path></g><g transform="translate(180 240) scale(-1 1)"><path stroke-width="2" d="M0-192 Q-14-170-48-164 Q-76-158-75-133 Q-105-134-104-106 Q-133-104-127-73 V120 Q-127 136-110 136 H0"></path><path d="M0-181 Q-12-164-45-158 Q-71-152-69-127 Q-99-128-98-100 Q-125-99-121-73 V120 Q-121 130-110 130 H0"></path><use href="#rosette" transform="translate(-142 -83) scale(.26)"></use><use href="#rosette" transform="translate(-142 -64) scale(.26)"></use><use href="#rosette" transform="translate(-142 -45) scale(.26)"></use><use href="#rosette" transform="translate(-142 -26) scale(.26)"></use><use href="#rosette" transform="translate(-142 -7) scale(.26)"></use><use href="#rosette" transform="translate(-142 12) scale(.26)"></use><use href="#rosette" transform="translate(-142 31) scale(.26)"></use><use href="#rosette" transform="translate(-142 50) scale(.26)"></use><use href="#rosette" transform="translate(-142 69) scale(.26)"></use><use href="#rosette" transform="translate(-142 88) scale(.26)"></use><path d="M0 178Q-34 146-65 166T-122 158Q-97 198-61 179T0 178M-64 167Q-91 130-112 152Q-96 149-91 160"></path></g><use href="#rosette" transform="translate(180 411) scale(1.15)"></use><use href="#rosette" transform="translate(180 103) scale(.83)"></use></g>
  <linearGradient id="stone"><stop stop-color="#ae653c"/><stop offset=".18" stop-color="#fff1bf"/><stop offset=".56" stop-color="#ffe4aa"/><stop offset=".95" stop-color="#d18a4c"/><stop offset="1" stop-color="#9f553a"/></linearGradient>
  <linearGradient id="copper"><stop stop-color="#73351e"/><stop offset=".27" stop-color="#ffd676"/><stop offset=".48" stop-color="#fff3a2"/><stop offset=".82" stop-color="#d0852e"/><stop offset="1" stop-color="#884321"/></linearGradient>
@@ -515,6 +547,7 @@ footer>.clock{mix-blend-mode:multiply}
     <button class="tap" aria-label="Tap to open Aarav and Meera’s invitation"><span>Tap to open</span></button>
   </div>
 
+  <button type="button" class="share-trigger" aria-haspopup="dialog" aria-controls="share"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#share-icon"/></svg>Share</button>
   <button class="skip">Skip</button>
   <button class="replay" hidden aria-label="Replay opening"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 11a9 9 0 1 0 3-6L3 8m0-6v6h6"/></svg></button>
   <a class="scroll" href="#invitation" hidden>Scroll<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 6 7 6 7-6" opacity=".48"/><path d="m5 12 7 6 7-6"/></svg></a>
@@ -556,7 +589,7 @@ footer>.clock{mix-blend-mode:multiply}
 <button><img alt="In the palace courtyard" decoding="async" data-art="couple-2"/></button>
 <button><img alt="Hand in hand" decoding="async" data-art="couple-3"/></button>
 <button><img alt="Our wedding mandap" decoding="async" data-art="mandap"/></button></div>
-<dialog aria-label="Wedding album">
+<dialog class="album" aria-label="Wedding album">
 <button aria-label="Close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
 <button aria-label="Previous"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><img alt="Beneath the arch" decoding="async" data-art="couple-1"/>
 <button aria-label="Next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
@@ -579,13 +612,83 @@ footer>.clock{mix-blend-mode:multiply}
 </div><div class="flourish">❦</div>
 <p>With all our love,</p><h2>Aarav &amp; Meera</h2>
 <p>With the Shah &amp; Mehta families</p>14 February 2027 · Rambagh Palace, Jaipur
+<button type="button" class="share-trigger" aria-haspopup="dialog" aria-controls="share"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#share-icon"/></svg>Share invitation</button>
 </footer>
 </main>
+<dialog id="share" aria-labelledby="share-title">
+  <button type="button" class="dismiss" aria-label="Close sharing"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <svg width="60" height="35" viewBox="-58 -60 116 67" aria-hidden="true"><use href="#lotus"/></svg>
+  <small id="share-title">Share invitation</small>
+  <h2>Aarav &amp; Meera</h2>
+  <p>14 February 2027<br>Rambagh Palace, Jaipur</p>
+  <a class="pill" id="whatsapp" target="_blank" rel="noopener noreferrer">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 17a9.5 9.5 0 1 1 3 3l-4.5 1.5z"/><path fill="currentColor" stroke="none" d="M8.6 6.8q.6-.3 1 .5l1 2q.2.5-.7 1.4-.4.4.1 1a9 9 0 0 0 3.1 2.5q.5.2.9-.4l.7-.8q.3-.3.9 0l2 .9q.5.2.3 1-.7 2.6-3.7 1.9-4.7-1.5-6.7-5.8-1.3-2.8 1.1-4.2"/></svg>
+    Share on WhatsApp
+  </a>
+  <button type="button" class="pill" id="copy-link">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>
+    Copy link
+  </button>
+  <button type="button" class="pill" id="native-share" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#share-icon"/></svg>More apps</button>
+  <input id="share-url" aria-label="Invitation link" readonly hidden>
+  <span id="share-status" role="status"></span>
+</dialog>
 <noscript>Enable JavaScript to open the invitation.</noscript>
 <script>
 const wedding = Date.parse("2027-02-14T18:00:00+05:30");
 const $ = selector => document.querySelector(selector);
 const header = $("header"), music = $(".music");
+
+// Share the public invitation even when previewing a local file or an album slide.
+const shareDialog=$("#share"), shareStatus=$("#share-status"), shareLink=$("#share-url");
+const invitation={
+  title:$('meta[property="og:title"]').content,
+  text:$('meta[property="og:description"]').content,
+  url:$('meta[property="og:url"]').content
+};
+shareLink.value=invitation.url;
+$("#whatsapp").href="https://wa.me/?text="+encodeURIComponent(
+  [invitation.title,invitation.text,invitation.url].join("\n\n")
+);
+for(const button of document.querySelectorAll(".share-trigger")){
+  button.onclick=()=>{
+    shareStatus.textContent="";
+    shareLink.hidden=true;
+    shareDialog.showModal();
+  };
+}
+$("#share .dismiss").onclick=()=>shareDialog.close();
+shareDialog.onclick=event=>{
+  if(event.target!==shareDialog)return;
+  const {left,right,top,bottom}=shareDialog.getBoundingClientRect();
+  if(event.clientX<left||event.clientX>right||event.clientY<top||event.clientY>bottom)shareDialog.close();
+};
+$("#copy-link").onclick=async()=>{
+  try{
+    await navigator.clipboard.writeText(invitation.url);
+    shareLink.hidden=true;
+    shareStatus.textContent="Invitation link copied";
+  }catch{
+    shareLink.hidden=false;
+    shareLink.focus();
+    shareLink.select();
+    shareStatus.textContent="Copy the selected link to share it.";
+  }
+};
+if(typeof navigator.share==="function"){
+  const more=$("#native-share");
+  more.hidden=false;
+  more.onclick=async()=>{
+    shareStatus.textContent="";
+    try{
+      await navigator.share(invitation);
+      shareDialog.close();
+    }catch(error){
+      if(error.name!=="AbortError")shareStatus.textContent="Try WhatsApp or copy the link.";
+    }
+  };
+}
+
 let audio, beat, noteIndex = 0;
 function chime(){
   const offset = [0,7,12,14,16,14,12,7,5,9,12,16,19,16,12,9][noteIndex++%16];
@@ -946,16 +1049,16 @@ const observer = new IntersectionObserver(entries=>{
 },{rootMargin:"0px 0px -22% 0px"});
 document.querySelectorAll("article").forEach(el=>observer.observe(el));
 
-const dialog=$("dialog"), photos=[...document.querySelectorAll(".strip img")];
+const dialog=$(".album"), photos=[...document.querySelectorAll(".strip img")];
 const dots=[...document.querySelectorAll(".dot")];
 let slide=0;
 function show(index){
   slide=(index+photos.length)%photos.length;
-  for(const img of [$(".frame img"),$("dialog img")]){
+  for(const img of [$(".frame img"),$(".album img")]){
     img.src=photos[slide].src;
     img.alt=photos[slide].alt;
   }
-  $("dialog p").textContent=photos[slide].alt;
+  $(".album p").textContent=photos[slide].alt;
   photos.forEach((img,i)=>{
     for(const b of [img.parentElement,dots[i]])b.setAttribute("aria-current",String(i===slide));
   });

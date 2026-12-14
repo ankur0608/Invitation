@@ -2,7 +2,11 @@
 
 ## Sharing a link
 
-Use `/index.html` on the deployed site for the emerald invitation. The original invitation is available at `/`, `/invite`, and `/invitation.html`. Both designs include their own photos for offline viewing.
+The storybook is available at `/`, `/invite`, and `/storybook.html`. Use `/index.html` for the emerald invitation and `/invitation.html` for the classic invitation.
+
+Guests can share the storybook from the cover or the footer. WhatsApp opens a draft. Copy link uses the clipboard or selects the URL for manual copying. More apps opens the device share menu where available.
+
+The storybook reads its public link, title, and message from the Open Graph tags in `public/storybook.html`. Local previews also share this public link. If the site moves, update the absolute URLs in `og:url`, `og:image`, and `twitter:image`. The storybook uses the classic invitation photo for link previews.
 
 Messaging apps need a public HTTPS address to fetch the preview. Next.js serves the title and an absolute link to the matching preview in the initial HTML. The emerald and classic images are `public/images/aarav-meera.jpg` and `public/images/aarav-meera-classic.jpg`. If a reverse proxy hides the public hostname, set `INVITATION_ORIGIN` to the public origin, including `https://`. For hosting without Next.js, use absolute HTTPS URLs for `og:image` and `twitter:image` and publish the JPEG with the HTML.
 
