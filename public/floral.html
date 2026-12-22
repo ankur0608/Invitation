@@ -3,12 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Aarav &amp; Meera | Wedding invitation</title>
-<meta name="description" content="You are invited to celebrate the wedding of Aarav and Meera. Open the invitation for dates and venues.">
-<meta name="theme-color" content="#fff7f5">
-<meta property="og:title" content="Aarav &amp; Meera are getting married">
-<meta property="og:description" content="Open the invitation for the celebration details and venue.">
+<title>Aarav &amp; Meera | Wedding Invitation</title>
+<meta name="description" content="Join us on 21 February 2027 at 7 PM at The Palace Lawns, Udaipur, Rajasthan.">
+<meta name="theme-color" content="#fcf4e8">
+<link rel="canonical" href="https://invitation-orcin-two.vercel.app/floral.html">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://invitation-orcin-two.vercel.app/floral.html">
+<meta property="og:title" content="Aarav &amp; Meera | Wedding Invitation">
+<meta property="og:description" content="Join us on 21 February 2027 at 7 PM at The Palace Lawns, Udaipur, Rajasthan.">
+<meta property="og:image" content="https://invitation-orcin-two.vercel.app/images/aarav-meera-floral.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarav and Meera beneath a palace arch, 21 February 2027, Udaipur">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aarav &amp; Meera | Wedding Invitation">
+<meta name="twitter:description" content="Join us on 21 February 2027 at 7 PM at The Palace Lawns, Udaipur, Rajasthan.">
+<meta name="twitter:image" content="https://invitation-orcin-two.vercel.app/images/aarav-meera-floral.jpg">
+<meta name="twitter:image:alt" content="Aarav and Meera beneath a palace arch, 21 February 2027, Udaipur">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E🌸%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1131,9 +1143,16 @@ window.ART = (function () {
 
   /* ---------- share ---------- */
   $('#shareBtn').onclick = async () => {
-    const data = { title: D.title, text: `You are invited to ${C.couple.one} & ${C.couple.two}'s wedding`, url: location.href.split('#')[0] };
+    const link = new URL($('link[rel="canonical"]').href);
+    link.search = location.search;
+    link.searchParams.delete('skip');
+    const data = {
+      title: D.title,
+      text: C.couple.one + ' & ' + C.couple.two + ' invite you to their wedding on ' + longTxt(WD) + ' at ' + tm(WD) + ', ' + venueFull + '.',
+      url: link.href
+    };
     try { if (navigator.share) { await navigator.share(data); return; } } catch (x) { return; }
-    try { await navigator.clipboard.writeText(data.url); toast('Link copied'); } catch (x) { toast('Copy the address from your browser bar'); }
+    try { await navigator.clipboard.writeText(data.url); toast('Link copied'); } catch (x) { window.prompt('Copy this invitation link', data.url); }
   };
 
   /* ---------- music ---------- */
